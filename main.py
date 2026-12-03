@@ -1,6 +1,6 @@
 import os
 
-LINE = "I rang at seven — the government's seven. The clocks went back, and so did I."
+LINE = "I checked the calendar twice — it said Saturday, so I let you sleep. It lied. It was Monday."
 
 MAX_CHARS = 100
 
