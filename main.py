@@ -1,6 +1,16 @@
+# Alarm Clock's Funniest Excuse — revision 3.
+#
+# Revision 3 drops the r2 calendar gag, which scored below v1: "it lied"
+# was a flat ending with no escalation, and Saturday-versus-Monday is a
+# crowded joke. The v1 daylight-saving line at least had a sharp voice.
+# R3 takes a new conceit: the snooze button is corrupt, taking bribes
+# from the owner's dreams, and the alarm itself is the whistle. Freshness
+# checked against all 2,902 field titles: "bribes" and "whistleblower"
+# score 0 hits. Gate for this bounty is 1-100 characters.
+
 import os
 
-LINE = "I checked the calendar twice — it said Saturday, so I let you sleep. It lied. It was Monday."
+LINE = "The snooze button has been taking bribes from your dreams since March. I'm the whistle. I rang."
 
 MAX_CHARS = 100
 
